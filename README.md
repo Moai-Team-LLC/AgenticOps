@@ -84,6 +84,20 @@ For the full layer wired together — schedule → backlog → bounded run with 
 and health — see [`examples/end-to-end.ts`](examples/end-to-end.ts)
 (`bun examples/end-to-end.ts`).
 
+## 🌐 Ecosystem
+
+AgenticOps is the **fleet-operations member** of the AgenticProduct family — the reference
+implementation of the [Agentic Product Standard](https://github.com/Moai-Team-LLC/agentic-product-standard)'s
+Fleet operations surface.
+
+|     | Repo                                                                                       | Use it when                                                                                          |
+| --- | ------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------- |
+| 📐  | **[agentic-product-standard](https://github.com/Moai-Team-LLC/agentic-product-standard)**   | You're **designing or building** an agent / agentic product — the standard + skills tell you _how_.  |
+| 🧠  | **[AgenticMind](https://github.com/Moai-Team-LLC/AgenticMind)**                              | You need a **knowledge & memory layer** — citation-enforced answers, replayable why-trace, over MCP. |
+| 🚦  | **AgenticOps** (this repo)                                                                  | You're **running a fleet** — manifests, backlog, scheduler, telemetry, policy.                        |
+| 🩺  | **[AgenticSelfHealingCode](https://github.com/Moai-Team-LLC/AgenticSelfHealingCode)**        | Your product needs **self-healing ops** — incident diagnosis (RCA copilot), test-suite healing, outcome-earned autonomy. |
+| 📊  | **Agent Performance Layer (APL)** — public release in progress                              | You need **observability & evals** — OTel traces, golden-set evals, failure clusters.                 |
+
 ## License
 
 Apache-2.0 © Moai Team LLC.
