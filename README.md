@@ -8,9 +8,21 @@
 of the *Fleet operations* surface of the
 [Agentic Product Standard](https://github.com/Moai-Team-LLC/agentic-product-standard).
 
-> Part of the Moai Team agentic stack:
-> **Standard** (the contract) → **[AgenticMind](https://github.com/Moai-Team-LLC/AgenticMind)**
-> (the knowledge / judgment layer) → **AgenticOps** (the runtime / ops layer).
+## 🌐 The AgenticProduct ecosystem
+
+The agentic stack, built in the open — one **standard** and four runnable **reference
+implementations**. Each layer is its own product; adopt only the ones you need:
+**run → remember → measure → heal.**
+
+| | Project | Layer — what it is |
+| --- | --- | --- |
+| 📐 | **[Agentic Product Standard](https://github.com/Moai-Team-LLC/agentic-product-standard)** | **The contract.** Principles, the autonomy ladder, the harness layers, eval discipline. Start here. |
+| ⚙️ | **AgenticOps** · <sub>this repo</sub> | **Runtime & operations.** Deployable agent manifests, coordinated scheduling, a durable backlog, bounded execution, fleet observability. Bun-native. |
+| 🧠 | **[AgenticMind](https://github.com/Moai-Team-LLC/AgenticMind)** | **Knowledge & memory.** Auditable, self-improving memory over MCP — citation-enforced answers, a replayable why-trace, a judge-gated loop. |
+| 📈 | **[AgenticPerformance](https://github.com/Moai-Team-LLC/AgenticPerformance)** | **Evals & observability.** OpenTelemetry traces, per-agent golden-set evals with a CI gate, failure clusters, and a governed improvement loop. |
+| 🩹 | **[AgenticSelfHealingCode](https://github.com/Moai-Team-LLC/AgenticSelfHealingCode)** · <sub>public release in progress</sub> | **Self-healing ops.** Production monitoring, incident diagnosis (RCA copilot), and test-suite healing, with hard verification gates. |
+
+**How they compose.** The **Standard** is the canon; **AgenticOps** runs the fleet and **AgenticMind** gives it memory and judges its answers; **AgenticPerformance** measures what they produce, and **AgenticSelfHealingCode** repairs what breaks.
 
 ## Why
 
