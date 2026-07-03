@@ -10,7 +10,8 @@ of the *Fleet operations* surface of the
 
 > Part of the Moai Team agentic stack:
 > **Standard** (the contract) → **[AgenticMind](https://github.com/Moai-Team-LLC/AgenticMind)**
-> (the knowledge / judgment layer) → **AgenticOps** (the runtime / ops layer).
+> (the knowledge / judgment layer) → **AgenticOps** (the runtime / ops layer) →
+> **[AgenticPerformance](https://github.com/Moai-Team-LLC/AgenticPerformance)** (the evals / improvement layer).
 
 ## Why
 
