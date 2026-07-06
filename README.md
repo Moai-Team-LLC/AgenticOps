@@ -87,6 +87,25 @@ For the full layer wired together — schedule → backlog → bounded run with 
 and health — see [`examples/end-to-end.ts`](examples/end-to-end.ts)
 (`bun examples/end-to-end.ts`).
 
+## 🌐 The AgenticProduct ecosystem
+
+The AgenticProduct family — a standard plus runnable reference implementations, built in the
+open. Each layer is its own product; adopt the ones you need.
+
+| | Repo | Layer |
+|---|---|---|
+| 📐 | **[agentic-product-standard](https://github.com/Moai-Team-LLC/agentic-product-standard)** | The contract — principles, the autonomy ladder, the 8-layer harness, eval discipline. |
+| 🧠 | **[AgenticMind](https://github.com/Moai-Team-LLC/AgenticMind)** | Knowledge & memory — auditable, self-improving, citation-enforced, over MCP. |
+| ⚙️ | **AgenticOps** (this repo) | Runtime & operations — deployable manifests, bounded runner, scheduling, durable backlog, fleet health. |
+| 📈 | **[AgenticPerformance](https://github.com/Moai-Team-LLC/AgenticPerformance)** | Performance & improvement — traces, evals, error taxonomy, and the governed improvement loop. |
+| 🩹 | **AgenticSelfHealingCode** *(private beta — opening soon)* | Self-healing ops — production monitoring, auto-repair, and test-suite healing. |
+| 🛡️ | **[AgenticAssurance](https://github.com/Moai-Team-LLC/AgenticAssurance)** | Assurance & security — red-team any agent for the OWASP Agentic risks (toxic-flow graph, side-effect detection, SARIF) and prove it is controlled with an auditor-ready evidence bundle. |
+
+**How they compose:** the Standard sets the contract; AgenticMind is the auditable engine and
+judge; **AgenticOps runs the fleet**; AgenticPerformance measures and improves it;
+AgenticSelfHealingCode repairs what breaks; and AgenticAssurance red-teams the result and proves
+it is safe under attack and audit-ready. All conform to the Standard.
+
 ## License
 
 Apache-2.0 © Moai Team LLC.
