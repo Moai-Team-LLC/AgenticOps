@@ -9,8 +9,11 @@ of the *Fleet operations* surface of the
 [Agentic Product Standard](https://github.com/Moai-Team-LLC/agentic-product-standard).
 
 > Part of the Moai Team agentic stack:
-> **Standard** (the contract) → **[AgenticMind](https://github.com/Moai-Team-LLC/AgenticMind)**
-> (the knowledge / judgment layer) → **AgenticOps** (the runtime / ops layer).
+> **[Standard](https://github.com/Moai-Team-LLC/agentic-product-standard)** (the contract) →
+> **[AgenticMind](https://github.com/Moai-Team-LLC/AgenticMind)** (knowledge & memory) →
+> **AgenticOps** (this repo — runtime & operations) →
+> **[AgenticPerformance](https://github.com/Moai-Team-LLC/AgenticPerformance)** (evals & improvement) →
+> **[AgenticAssurance](https://github.com/Moai-Team-LLC/AgenticAssurance)** (security & assurance).
 
 ## Why
 
