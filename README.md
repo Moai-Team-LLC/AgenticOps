@@ -10,7 +10,7 @@ of the *Fleet operations* surface of the
 
 ## 🌐 The AgenticProduct ecosystem
 
-One standard and six reference implementations you can run — together they close the loop every production agent needs: **run → remember → measure → heal**, with security as a cross-cutting assurance plane.
+One standard and five reference implementations you can run — together they close the loop every production agent needs: **run → remember → measure**, with security as a cross-cutting assurance plane.
 
 |  | Project | Role |
 |---|---|---|
